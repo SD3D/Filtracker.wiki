@@ -35,7 +35,7 @@ ___
 Start by selecting the “Get More…” button from within the plugin manager section of the Octoprint settings.
 Paste the Filtracker [development branch URL](https://github.com/SD3D/Filtracker/archive/sd3d-develop.zip) (right click link and copy link address) into the “...from URL” text box and click the install button. 
 
-![Installation button](https://lh4.googleusercontent.com/hgC6RsUzoPF7qt9-5nSGyc9I58TLaouPyHB9SOS_1bSlHII0_pzOauTI-yZw7ggHXu6heJvcZx801lg=w1920-h918)
+![Installation button](http://www.sd3d.com/wp-content/uploads/2017/05/filtrackerstep1.png)
 
 Wait for the plugin to finish installing before continuing.
 
@@ -45,11 +45,11 @@ ___
 Once the plugin has been installed, the system will prompt you to restart Octoprint. Hit restart and wait for the UI to come back up.
 When the screen refreshes itself, you should be greeted with the setup wizard dialog. To the right of SD3D, click the install dependency packages button. 
 
-![Install Dependancies](http://www.sd3d.com/wp-content/uploads/2017/05/filtrackerstep1.png)
+![Install Dependancies](http://www.sd3d.com/wp-content/uploads/2017/05/filtrackerstep2.png)
 
 **NOTE: This step may take several minutes depending on your system configuration. Do not touch anything until you receive a prompt that the install has completed successfully. If you terminate this step prematurely, the plugin will not function properly.**
 
-![Install Complete](https://lh4.googleusercontent.com/JQN0lZKP_-rTqfwhihGze_vgb1AX08uT5qcxLihO-VHhpdsC2VF1uZBKMMDTof4mWfkgDtKaiC4uz4g=w1920-h918)
+![Install Complete](http://www.sd3d.com/wp-content/uploads/2017/05/filtrackerinstallcomplete.png)
 
 Once you see this dialog box pop up, that means the dependencies have been successfully installed for the plugin to function properly. Hit Ok and then Finish within the Setup Wizard to continue. 
 
@@ -58,7 +58,7 @@ ___
 ### Step 3. Plugin Configuration
 Proceed to the plugin settings section for the new Filtracker plugin and ensure the following settings are selected:
 
-![Plugin Settings](https://lh5.googleusercontent.com/YGtFo6LUu8rQFw2tcuLxopA2l0Rv4cwQUP5AxKEGBpoRQzWkkAIhg1btKFDRvG9CiHAukemaLvetAe8=w1920-h918)
+![Plugin Settings](http://www.sd3d.com/wp-content/uploads/2017/05/filtrackersharing.png)
 
 Also make sure to set the desired layer height and infill percentage for the automatic slicing capabilities. You can update these default values at any time, but they both need to be populated for the plugin to function properly.
 Congratulations! The Filtracker Plugin is now configured for use on your printer. 
@@ -98,7 +98,7 @@ ___
 ### Scanning QR Codes
 To get started, simply scan the QR code for the material you would like to print with. Press the “scan QR” button within the controls tab and make sure the QR code appears to be fully visible and clear within the webcam stream. You should receive a notification like this in the upper right corner of the screen if you have setup everything properly:
 
-![Scan Successful](https://lh6.googleusercontent.com/P-GvJP_71XHLLrNaFJH_K6MWxYk79K-ySFnBgb8tQL_nYR0GJ2o9hsOtkwiTQ5jbNIQLHN-BJ781lK4=w1920-h918)
+![Scan Successful](http://www.sd3d.com/wp-content/uploads/2017/05/QRCodeScanned.png)
 
 If you have not yet set up a profile for this material, you will receive a message alerting you that a matching profile could not be found and prompting you to set up a profile for the loaded material. 
 
