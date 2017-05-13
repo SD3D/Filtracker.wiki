@@ -7,7 +7,7 @@
 * Raspberry Pi3
 * RaspiCam
 * Micro SD card (minimum 2Gb capacity)
-* Octopi 0.13 (stable) OS image
+* Octopi 0.13 ([stable](https://octopi.octoprint.org/latest)) OS image
 * Octoprint 1.3.2 or higher
 * Internet connection
 * 3D printing filament
