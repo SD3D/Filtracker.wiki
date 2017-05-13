@@ -5,7 +5,7 @@
 **System Requirements**
 
 * Raspberry Pi3
-* RaspiCam (v1 or v2)
+* RaspiCam
 * Micro SD card (minimum 2Gb capacity)
 * Octopi 0.13 (stable) OS image
 * Octoprint 1.3.2 or higher
