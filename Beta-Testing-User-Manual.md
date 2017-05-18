@@ -87,7 +87,10 @@ ___
 ### Step 5. Setting up Material Profiles
 
 Material profiles may be set up using the standard CuraEngine plugin provided with Octoprint. It is important to name the material profiles appropriately for them to be associated with the correct QR codes. 
-When you upload your .ini files, make sure both the name and identifier match the first seven digits of the MUID issued with your QR code. This will associate the material profiles with the appropriate material spools once they are scanned. For example, If the issued MUID is A1700AA000, the profile name and identifier should be set to A1700AA. Repeat steps 4 and 5 for each material you load onto the printer.
+
+When you upload your .ini files, make sure the identifier matches the first seven digits of the MUID issued with your QR code. This will associate the material profiles with the appropriate material spools once they are scanned. 
+
+For example, If the issued MUID is A1700AA000, the profile identifier should be set to A1700AA. Repeat steps 4 and 5 for each material you load onto the printer.
 
 ___
 
