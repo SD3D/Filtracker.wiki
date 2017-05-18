@@ -104,7 +104,7 @@ Requires user confirmation if filament runout is imminent for the upcoming print
 
 * Automatic material profile matching: Finds a matching material profile stored locally for automatic slicing within CuraEngine based on the currently loaded spool (MUID)
 
-* Cloud profile optimization: If a matching profile cannot be found locally, the system will download an optimized material profile based on historic performance analytics specific to your printer configuration -- NOTE: this feature will likely under-perform during beta testing as there is limited analytics data available for your machine configuration. It's probably best to set up your preferred profiles locally for now.
+* Cloud profile optimization: If a matching profile cannot be found locally, the system will download an optimized material profile based on historic performance analytics specific to your printer configuration -- NOTE: this feature will likely under-perform during beta testing as there will be limited analytics data available for your machine configuration. It's probably best to set up your preferred profiles locally for now.
 
 * Automatically slices and prints with the correct material profile for whichever spool was most recently scanned/loaded into the printer.
 
