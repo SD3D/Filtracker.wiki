@@ -102,7 +102,9 @@ Now that the plugin is configured, it is time to start actually using it to stre
 * Pre-emptive filament runout alerts: Know whether or not you will run out of filament before the print actually starts
 Requires user confirmation if filament runout is imminent for the upcoming print
 
-* Automatic material profile matching (local only during beta testing): Finds a matching machine specific material profile for automatic slicing within CuraEngine based on the currently loaded spool (MUID)
+* Automatic material profile matching: Finds a matching material profile stored locally for automatic slicing within CuraEngine based on the currently loaded spool (MUID)
+
+* Cloud profile optimization: If a matching profile cannot be found locally, the system will download an optimized material profile based on historic performance analytics specific to your printer configuration -- NOTE: this feature will likely under-perform during beta testing as there is limited analytics data available for your machine configuration. It's probably best to set up your preferred profiles locally for now.
 
 * Automatically slices and prints with the correct material profile for whichever spool was most recently scanned/loaded into the printer.
 
