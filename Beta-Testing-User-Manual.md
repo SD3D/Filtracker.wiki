@@ -1,6 +1,6 @@
 # Filtracker Plugin Beta Tester Manual
 
-**Revised May 08, 2017**
+**Revised May 18, 2017**
 
 ## An Octoprint plugin to help track material inventory and optimize print settings in the cloud.
 
@@ -56,13 +56,21 @@ Once you see this dialog box pop up, that means the dependencies have been succe
 ___
 
 ### Step 3. Plugin Configuration
-Proceed to the Filtracker plugin settings section and ensure that both “Cloud Mode” and “AutoPrint Mode” are selected. This will allow the plugin to download optimized profiles for your configuration and automatically print uploaded STL files with those optimized settings.
+Proceed to the Filtracker plugin settings section and **ensure that both “Cloud Mode” and “AutoPrint Mode” are selected**. This will allow the plugin to download optimized profiles for your configuration and automatically print uploaded STL files with those optimized settings.
 
 ![Plugin Settings](http://www.sd3d.com/wp-content/uploads/2017/05/filtracker-settings.png)
 
-Also make sure to set your desired layer height and infill percentage for the AutoPrint capabilities. You can update these default values at any time, but they both need to be populated for the plugin to function properly.
+Also make sure to **set your desired layer height and infill percentage** for the AutoPrint capabilities. You can update these default values at any time, but they both need to be populated for the plugin to function properly.
 
-Congratulations! The Filtracker Plugin is now configured for use on your printer. 
+Next you need to **ensure your printer profile is configured properly**. It must include the properly named printer make and model. The example below is properly filled out with the printer make in the name field (ie. German RepRap) and model name in the model field (ie. X400). The identifier field should be left untouched, saving the auto formatted data based on the printer make (ie. german_reprap). If the identifier field says _default, you will need to make a new profile such that the identifier reads the printer make in lowercase and without any spaces. 
+
+![Printer Profile](http://www.sd3d.com/wp-content/uploads/2017/05/printerprofile.png)
+
+Also **make sure that the currently configured nozzle diameter is entered accurately** within the printer profile under the “Hotend & extruder” tab. Now ensure this properly configured printer profile is marked as your default printer profile and restart octoprint. Once the server restarts and the UI refreshes, you should now see the properly formatted printer make and model in the upper right hand corner of the screen next to the settings icon:
+
+![Printer Make and Model](http://www.sd3d.com/wp-content/uploads/2017/05/makemodel.png)
+
+**Congratulations!** The Filtracker Plugin is now configured for use on your printer. 
 
 Now it’s time to generate your first QR code to scan into the system. During the beta testing phase, users will be required to issue their own QR codes in order for their material to be properly tracked by the Filtracker plugin. The QR code generation process will be covered in the next section.
 ___
