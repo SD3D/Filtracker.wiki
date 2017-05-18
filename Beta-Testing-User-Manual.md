@@ -61,7 +61,9 @@ Proceed to the Filtracker plugin settings section and ensure that both “Cloud 
 ![Plugin Settings](http://www.sd3d.com/wp-content/uploads/2017/05/filtracker-settings.png)
 
 Also make sure to set your desired layer height and infill percentage for the AutoPrint capabilities. You can update these default values at any time, but they both need to be populated for the plugin to function properly.
+
 Congratulations! The Filtracker Plugin is now configured for use on your printer. 
+
 Now it’s time to generate your first QR code to scan into the system. During the beta testing phase, users will be required to issue their own QR codes in order for their material to be properly tracked by the Filtracker plugin. The QR code generation process will be covered in the next section.
 ___
 
