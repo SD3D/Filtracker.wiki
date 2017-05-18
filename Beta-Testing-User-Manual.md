@@ -43,7 +43,7 @@ ___
 
 ### Step 2. Setup Wizard
 Once the plugin has been installed, the system will prompt you to restart Octoprint. Hit restart and wait for the UI to come back up.
-When the screen refreshes itself, you should be greeted with the setup wizard dialog. To the right of SD3D, click the install dependency packages button. 
+When the screen refreshes itself, you should be greeted with the setup wizard dialog. Set your desired infill for automatic printing and click the install dependency packages button to proceed. 
 
 ![Install Dependancies](http://www.sd3d.com/wp-content/uploads/2017/05/installdependencies.png)
 
@@ -56,11 +56,11 @@ Once you see this dialog box pop up, that means the dependencies have been succe
 ___
 
 ### Step 3. Plugin Configuration
-Proceed to the plugin settings section for the new Filtracker plugin and ensure the following settings are selected:
+Proceed to the Filtracker plugin settings section and ensure that both “Cloud Mode” and “AutoPrint Mode” are selected. This will allow the plugin to download optimized profiles for your configuration and automatically print uploaded STL files with those optimized settings.
 
-![Plugin Settings](http://www.sd3d.com/wp-content/uploads/2017/05/filtrackersharing.png)
+![Plugin Settings](http://www.sd3d.com/wp-content/uploads/2017/05/filtracker-settings.png)
 
-Also make sure to set the desired layer height and infill percentage for the automatic slicing capabilities. You can update these default values at any time, but they both need to be populated for the plugin to function properly.
+Also make sure to set your desired layer height and infill percentage for the AutoPrint capabilities. You can update these default values at any time, but they both need to be populated for the plugin to function properly.
 Congratulations! The Filtracker Plugin is now configured for use on your printer. 
 Now it’s time to generate your first QR code to scan into the system. During the beta testing phase, users will be required to issue their own QR codes in order for their material to be properly tracked by the Filtracker plugin. The QR code generation process will be covered in the next section.
 ___
