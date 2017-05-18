@@ -126,7 +126,7 @@ ___
 ### Profile Matching & Automatic Slicing
 Once you upload an STL, the system should automatically slice the STL with the correct material profile and start the print. The system will first look for a localized profile match and if it can’t find one, it will search the cloud for the best matching profile for the machine and material combination being used. 
 
-When looking for a material profile in the cloud, the system will utilize the Printer Profile data to find a match. Therefore, It is important for you to keep the printer profile (Octoprint Settings -> Printer Profiles) up to date with accurate data to provide a good match when the system is looking for a matching profile from the cloud (cloud profile matching not available during beta testing).  
+When looking for a material profile in the cloud, the system will utilize the Printer Profile data to find a match. Therefore, It is important for you to keep the printer profile (Octoprint Settings -> Printer Profiles) up to date with accurate data to provide a good match when the system is looking for a matching profile from the cloud (as noted previously, cloud profile matching may not work well during beta testing due to lacking data on your printer configuration).  
 
 Using this workflow, you can set up as many profiles as you will ever need and switch between materials seamlessly without ever having to manually slice your models again! The remaining filament length will be stored on the network and retrieved whenever the QR code is scanned, allowing you to swap between multiple spools and printers without ever losing track of the remaining length on the spool. 
 
