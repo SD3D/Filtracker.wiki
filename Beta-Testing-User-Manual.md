@@ -95,7 +95,7 @@ When you upload your .ini files, make sure the identifier matches the first seve
 ___
 
 ### Using the Plugin
-Now that the plugin is configured, it is time to start actually using it to streamline your printing process. The main features to explore in the beta version of the plugin include:
+Now that the plugin is configured, it is time to start actually using it to streamline your printing process. The stable features to explore in the beta version of the plugin include:
 
 * Filament inventory tracking: returns real-time filament length remaining along with various information about the material that is currently loaded
 
@@ -104,9 +104,11 @@ Requires user confirmation if filament runout is imminent for the upcoming print
 
 * Automatic material profile matching: Finds a matching material profile stored locally for automatic slicing within CuraEngine based on the currently loaded spool (MUID)
 
-* Cloud profile optimization: If a matching profile cannot be found locally, the system will download an optimized material profile based on historic performance analytics specific to your printer configuration -- NOTE: this feature will likely under-perform during beta testing as there will be limited analytics data available for your machine configuration. It's probably best to set up your preferred profiles locally for now.
-
 * Automatically slices and prints with the correct material profile for whichever spool was most recently scanned/loaded into the printer.
+
+Additionally, there are some experimental features you can check out if you are feeling brave (note that these features may not work properly during beta testing due to lacking data on your machine configuration):
+
+* Cloud profile optimization: If a matching profile cannot be found locally, the system will download an optimized material profile based on historic performance analytics specific to your printer configuration. 
 
 ___
 
