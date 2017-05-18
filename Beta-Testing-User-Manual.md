@@ -45,7 +45,7 @@ ___
 Once the plugin has been installed, the system will prompt you to restart Octoprint. Hit restart and wait for the UI to come back up.
 When the screen refreshes itself, you should be greeted with the setup wizard dialog. To the right of SD3D, click the install dependency packages button. 
 
-![Install Dependancies](http://www.sd3d.com/wp-content/uploads/2017/05/filtrackerstep2.png)
+![Install Dependancies](http://www.sd3d.com/wp-content/uploads/2017/05/installdependencies.png)
 
 **NOTE: This step may take several minutes depending on your system configuration. Do not touch anything until you receive a prompt that the install has completed successfully. If you terminate this step prematurely, the plugin will not function properly.**
 
