@@ -90,7 +90,7 @@ Material profiles may be set up using the standard CuraEngine plugin provided wi
 
 When you upload your .ini files, make sure the identifier matches the first seven digits of the MUID issued with your QR code. This will associate the material profiles with the appropriate material spools once they are scanned. 
 
-For example, If the issued MUID is A1700AA000, the profile identifier should be set to A1700AA. Repeat steps 4 and 5 for each material you load onto the printer.
+**For example: if the issued MUID is A1700AA000, the profile identifier should be set to A1700AA**. Repeat steps 4 and 5 for each material you load onto the printer.
 
 ___
 
