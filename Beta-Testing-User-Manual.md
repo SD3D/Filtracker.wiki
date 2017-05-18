@@ -76,7 +76,7 @@ Now it’s time to generate your first QR code to scan into the system. During t
 ___
 
 ### Step 4. Issuing QR Codes
-Issuing QR codes that are compatible with the Filtracker system is simple. Just, navigate to the Material QR Code Generator and fill out the form with the proper material selections. During the beta testing phase, all material QR codes are free. Apply the discount code BETA100 before hitting submit. During beta testing you may only submit one QR code at a time. 
+Issuing QR codes that are compatible with the Filtracker system is simple. Just, navigate to the [Material QR Code Generator](http://www.sd3d.com/mat-qr-db/) and fill out the form with the proper material selections. During the beta testing phase, all material QR codes are free. Apply the discount code BETA100 before hitting submit. During beta testing you may only submit one QR code at a time. 
 
 Once you hit submit, check your email for the issued QR code that corresponds to the material selection you submitted. The ten digit link provided in the email is the material unique identifier (MUID) issued with your QR code (you will need to reference this MUID in step 5). 
 
