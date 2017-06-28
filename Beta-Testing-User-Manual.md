@@ -39,6 +39,8 @@ Copy the latest Filtracker [Release URL](https://github.com/SD3D/Filtracker/rele
 
 ![Installation button](http://www.sd3d.com/wp-content/uploads/2017/05/filtrackerstep1.png)
 
+![Installation button](http://www.sd3d.com/wp-content/uploads/2017/06/fromurl.png)
+
 Wait for the plugin to finish installing before continuing.
 
 ___
