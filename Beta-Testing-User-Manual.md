@@ -33,7 +33,7 @@ ___
 
 ### Step 1. Install Plugin
 Start by selecting the “Get More…” button from within the plugin manager section of the Octoprint settings.
-Paste the Filtracker [development branch URL](https://github.com/SD3D/Filtracker/archive/sd3d-develop.zip) (right click link and copy link address) into the “...from URL” text box and click the install button. 
+Copy the latest Filtracker [Release URL](https://github.com/SD3D/Filtracker/releases/latest) (right click link and copy link address from the .zip source code at the bottom of the page) and paste it into the “...from URL” text box and click the install button. 
 
 ![Installation button](http://www.sd3d.com/wp-content/uploads/2017/05/filtrackerstep1.png)
 
