@@ -1,6 +1,6 @@
 # Filtracker Plugin Beta Tester Manual
 
-**Revised May 18, 2017**
+**Revised June 27, 2017**
 
 ## An Octoprint plugin to help track material inventory and optimize print settings in the cloud.
 
