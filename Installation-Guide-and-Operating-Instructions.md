@@ -1,4 +1,4 @@
-# Filtracker Plugin Beta Tester Manual
+# Installation Guide and Operating Instructions
 
 **Revised June 27, 2017**
 
