@@ -1,4 +1,4 @@
-# Filtracker
+# Setup Guide
 
 **Revised June 27, 2017**
 
