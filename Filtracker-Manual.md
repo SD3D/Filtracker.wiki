@@ -1,5 +1,3 @@
-# Setup Guide
-
 **Revised June 27, 2017**
 
 ## An Octoprint plugin to help track material inventory and optimize print settings in the cloud.
