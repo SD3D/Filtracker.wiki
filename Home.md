@@ -13,7 +13,6 @@
 * 3D printing filament
 * FFF 3D printer ([compatible with Octoprint](https://github.com/foosel/OctoPrint/wiki/Supported-Printers))
 
-_By participating in beta testing and installing the beta release of the Filtracker plugin, you agree to share plugin usage data with SD3D._
 ___
 
 ### Contents:
